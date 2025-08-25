@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Dreams Donuts - Heavenly Treats</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="floating-shape shape1"></div>
+        <div class="floating-shape shape2"></div>
+        <div class="floating-shape shape3"></div>
+        <div class="floating-shape shape4"></div>
+        <div class="floating-shape shape5"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <i class="fas fa-donut-bite"></i>
+                <span>sweet dreams</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be dynamically added here -->
+        </div>
+        <div class="cart-total">
+            <h4>Total: $<span id="cartTotal">0.00</span></h4>
+            <button class="order-now-btn" id="orderNowBtn">Order Now</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Heavenly Donuts</h1>
+                <p>Experience the perfect blend of fluffy texture and heavenly flavors. Made fresh daily with love and premium ingredients.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToSection('products')">Order Now</button>
+                    <button class="btn-secondary" onclick="scrollToSection('about')">Learn More</button>
+                </div>
+                <div class="payment-methods">
+                    <span>We Accept:</span>
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-paypal"></i>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Replace this with your hero donut image -->
+                <img src="q-removebg-preview.png" alt="Delicious Donut" class="hero-image-img">
+                <!-- If you don't have an image yet, uncomment the placeholder below -->
+                <!-- <div class="image-placeholder hero-image-placeholder">
+                    <i class="fas fa-image"></i>
+                    <p>Large Hero Donut Image</p>
+                    <small>Recommended: 600x600px</small>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2>Donut Gallery</h2>
+            <p class="section-subtitle"><i>A visual feast of our delicious creations</i></p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <!-- Replace with your gallery image 1 -->
+                    <img src="59bf33c0-cc1e-4b63-8b2f-614c5d36a54b.jpg" alt="Donut Variety 1" class="gallery-image">
+                    <!-- <div class="image-placeholder gallery-image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Gallery Image 1</p>
+                        <small>400x300px</small>
+                    </div> -->
+                </div>
+                <div class="gallery-item">
+                    <!-- Replace with your gallery image 2 -->
+                    <img src="7795ffe7-9974-47ce-9292-caa8d0477ad1.jpg" alt="Donut Variety 2" class="gallery-image">
+                    <!-- <div class="image-placeholder gallery-image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Gallery Image 2</p>
+                        <small>400x300px</small>
+                    </div> -->
+                </div>
+                <div class="gallery-item">
+                    <!-- Replace with your gallery image 3 -->
+                    <img src="014337a0-5e9a-464d-9a16-3a799794f49f.jpg" alt="Donut Variety 3" class="gallery-image">
+                    <!-- <div class="image-placeholder gallery-image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Gallery Image 3</p>
+                        <small>400x300px</small>
+                    </div> -->
+                </div>
+                <div class="gallery-item">
+                    <!-- Replace with your gallery image 4 -->
+                    <img src="487009ad-9c3d-4c8f-8141-dae1761fc606.jpg" alt="Donut Variety 4" class="gallery-image">
+                    <!-- <div class="image-placeholder gallery-image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Gallery Image 4</p>
+                        <small>400x300px</small>
+                    </div> -->
+                </div>
+                <div class="gallery-item">
+                    <!-- Replace with your gallery image 5 -->
+                    <img src="cdc7c7d5-ac10-49cc-b722-61857dd1982d.jpg" alt="Donut Variety 5" class="gallery-image">
+                    <!-- <div class="image-placeholder gallery-image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Gallery Image 5</p>
+                        <small>400x300px</small>
+                    </div> -->
+                </div>
+                <div class="gallery-item">
+                    <!-- Replace with your gallery image 6 -->
+                    <img src="f8eb052d-c5e1-422c-b014-b8f29609b22c.jpg" alt="Donut Variety 6" class="gallery-image">
+                    <!-- <div class="image-placeholder gallery-image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Gallery Image 6</p>
+                        <small>400x300px</small>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2>Our Delicious Donuts</h2>
+            <div class="products-grid">
+                <div class="product-card" data-name="Classic Glazed" data-price="3.99">
+                    <div class="product-image">
+                        <!-- Replace with your Classic Glazed donut image -->
+                        <img src="Classic-bigappledonuts.png" alt="Classic Glazed Donut" class="product-image-img">
+                        <!-- <div class="image-placeholder product-image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <p>Classic Glazed</p>
+                            <small>400x300px</small>
+                        </div> -->
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Glazed</h3>
+                        <p class="product-description">Traditional glazed donut with perfect sweetness</p>
+                        <div class="product-price">$3.99</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('Classic Glazed', 3.99)">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Chocolate Dream" data-price="4.49">
+                    <div class="product-image">
+                        <!-- Replace with your Chocolate Dream donut image -->
+                        <img src="Chocoholic-side-202409.png" alt="Chocolate Dream Donut" class="product-image-img">
+                        <!-- <div class="image-placeholder product-image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <p>Chocolate Dream</p>
+                            <small>400x300px</small>
+                        </div> -->
+                    </div>
+                    <div class="product-info">
+                        <h3>Chocolate Dream</h3>
+                        <p class="product-description">Rich chocolate glaze with sprinkles</p>
+                        <div class="product-price">$4.49</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('Chocolate Dream', 4.49)">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Strawberry Delight" data-price="4.99">
+                    <div class="product-image">
+                        <!-- Replace with your Strawberry Delight donut image -->
+                        <img src="Berry-Bliss-bigappledonuts.png" alt="Strawberry Delight Donut" class="product-image-img">
+                        <!-- <div class="image-placeholder product-image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <p>Strawberry Delight</p>
+                            <small>400x300px</small>
+                        </div> -->
+                    </div>
+                    <div class="product-info">
+                        <h3>Strawberry Delight</h3>
+                        <p class="product-description">Fresh strawberry glaze with real fruit</p>
+                        <div class="product-price">$4.99</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('Strawberry Delight', 4.99)">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+                
+
+                <div class="product-card" data-name="Maple Bacon" data-price="5.49">
+                    <div class="product-image">
+                        <!-- Replace with your Maple Bacon donut image -->
+                        <img src="Tireomisu-bigappledonuts.png" alt="Tireomisu" class="product-image-img">
+                        <!-- <div class="image-placeholder product-image-placeholder">
+                            <i class="fas fa-image"></i>
+                            <p>Maple Bacon</p>
+                            <small>400x300px</small>
+                        </div> -->
+                    </div>
+                    <div class="product-info">
+                        <h3>Tireomisu</h3>
+                        <p class="product-description">Indulge in the classic flavors of tiramisu and oreo with our Tireomisu donut</p>
+                        <div class="product-price">$8.49</div>
+                        <button class="add-to-cart-btn" onclick="addToCart('Maple Bacon', 5.49)">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <!-- Replace with your about us image -->
+                    <img src="d0c46f39-5c37-47f6-a3cb-63db1edb749b-removebg-preview.png" alt="About Sweet Dreams Donuts" class="about-image-img">
+                    <!-- <div class="image-placeholder about-image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>About Us Image</p>
+                        <small>500x400px</small>
+                    </div> -->
+                </div>
+                <div class="about-text">
+                    <h2><em><i>Our Story</i></em></h2>
+                    <p>At Sweet Dreams Donuts, we believe every bite should be a moment of pure joy. Our donuts are crafted with the finest ingredients, baked fresh every morning, and served with a smile.</p>
+                    <p>From our classic glazed to our innovative maple bacon creation, each donut tells a story of passion, creativity, and dedication to quality. We source local ingredients whenever possible and never compromise on taste.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <span>Made with Love</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-leaf"></i>
+                            <span>Fresh Daily</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-star"></i>
+                            <span>Premium Quality</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Behind the Scenes Section -->
+    <section class="behind-scenes">
+        <div class="container">
+            <h2>Behind the Scenes</h2>
+            <p class="section-subtitle"><i>See how we create our delicious donuts</i></p>
+            <div class="behind-scenes-grid">
+                <div class="behind-scenes-item">
+                    <!-- Replace with your baking process image -->
+                    <img src="hi.jpg" alt="Baking Process" class="behind-scenes-image">
+                    <!-- <div class="image-placeholder behind-scenes-image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Baking Process</p>
+                        <small>350x250px</small>
+                    </div> -->
+                    <h4>Fresh Baking</h4>
+                    <p><i>Watch our expert bakers create perfect donuts</i></p>
+                </div>
+                <div class="behind-scenes-item">
+                    <!-- Replace with your ingredients image -->
+                    <img src="fi.png" alt="Quality Ingredients" class="behind-scenes-image">
+                    <!-- <div class="image-placeholder behind-scenes-image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Ingredients</p>
+                        <small>350x250px</small>
+                    </div> -->
+                    <h4>Quality Ingredients</h4>
+                    <p><i>use only the finest, freshest ingredients</i></p>
+                </div>
+                <div class="behind-scenes-item">
+                    <!-- Replace with your decorating image -->
+                    <img src="ji.jpg" alt="Decorating Process" class="behind-scenes-image">
+                    <!-- <div class="image-placeholder behind-scenes-image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Decorating</p>
+                        <small>350x250px</small>
+                    </div> -->
+                    <h4>Artistic Decorating</h4>
+                    <p><i>Each donut is decorated with care and creativity</i></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Jamestown, ND, United States, North Dakota</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 701-320-3146</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>sweetdreams6@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Sat: 7AM - 8PM<br>Sunday: 8AM - 6PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sweet Dreams Donuts</h3>
+                    <p>Bringing joy one donut at a time.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/sweetdreamsminidonutsnd/"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/sweet.dream.donuts/"><i class="fas fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Payment Methods</h4>
+                    <div class="payment-icons">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-paypal"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sweet Dreams Donuts. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
